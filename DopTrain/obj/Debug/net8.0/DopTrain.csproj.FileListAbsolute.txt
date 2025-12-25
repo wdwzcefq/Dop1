@@ -1,0 +1,14 @@
+C:\Users\12\source\repos\DopTrain\DopTrain\bin\Debug\net8.0\DopTrain.exe
+C:\Users\12\source\repos\DopTrain\DopTrain\bin\Debug\net8.0\DopTrain.deps.json
+C:\Users\12\source\repos\DopTrain\DopTrain\bin\Debug\net8.0\DopTrain.runtimeconfig.json
+C:\Users\12\source\repos\DopTrain\DopTrain\bin\Debug\net8.0\DopTrain.dll
+C:\Users\12\source\repos\DopTrain\DopTrain\bin\Debug\net8.0\DopTrain.pdb
+C:\Users\12\source\repos\DopTrain\DopTrain\obj\Debug\net8.0\DopTrain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\12\source\repos\DopTrain\DopTrain\obj\Debug\net8.0\DopTrain.AssemblyInfoInputs.cache
+C:\Users\12\source\repos\DopTrain\DopTrain\obj\Debug\net8.0\DopTrain.AssemblyInfo.cs
+C:\Users\12\source\repos\DopTrain\DopTrain\obj\Debug\net8.0\DopTrain.csproj.CoreCompileInputs.cache
+C:\Users\12\source\repos\DopTrain\DopTrain\obj\Debug\net8.0\DopTrain.dll
+C:\Users\12\source\repos\DopTrain\DopTrain\obj\Debug\net8.0\refint\DopTrain.dll
+C:\Users\12\source\repos\DopTrain\DopTrain\obj\Debug\net8.0\DopTrain.pdb
+C:\Users\12\source\repos\DopTrain\DopTrain\obj\Debug\net8.0\DopTrain.genruntimeconfig.cache
+C:\Users\12\source\repos\DopTrain\DopTrain\obj\Debug\net8.0\ref\DopTrain.dll
